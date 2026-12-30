@@ -11,7 +11,7 @@
 
 override_dh_install:
 	dh_install
-	rsync -a filesystem/* debian/msedge-extq/
+	mkdir -p debian/msedge-extq
 	dh_modify_debdir
 
 # override_dh_link:
